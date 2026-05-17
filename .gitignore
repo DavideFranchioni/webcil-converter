@@ -1,0 +1,24 @@
+# Build output
+bin/
+obj/
+*.dll
+*.pdb
+*.exe
+
+# IDE / editor
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+*.DS_Store
+Thumbs.db
+
+# Test inputs (do not commit binary WebCIL/WASM samples)
+*.webcil
+*.wasm
+
+# NuGet
+*.nupkg
+packages/
